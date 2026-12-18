@@ -19,6 +19,9 @@ env/
 # Jupyter Notebook
 .ipynb_checkpoints/
 
+# Raw datasets
+data/raw/*.csv
+
 # Testing and coverage
 .pytest_cache/
 .coverage
