@@ -1,3 +1,5 @@
+import os
+
 import httpx
 import streamlit as st
 
@@ -11,7 +13,10 @@ st.set_page_config(
     layout="wide",
 )
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv(
+    "API_URL",
+    "http://127.0.0.1:8000",
+).rstrip("/")
 
 st.title("📊 Customer Churn Prediction & Retention Intelligence")
 st.write("Predict customer churn risk using the trained machine learning model.")

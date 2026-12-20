@@ -1,0 +1,13 @@
+.git/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/
+data/
+tests/
+.env
+.env.*
+.streamlit/secrets.toml
