@@ -43,6 +43,9 @@ Thumbs.db
 
 # Generated ML artifacts
 artifacts/models/*
+!artifacts/models/preprocessor.joblib
+!artifacts/models/class_weighted_ann.keras
+!artifacts/models/classification_threshold.json
 artifacts/plots/*
 
 # Generated data
